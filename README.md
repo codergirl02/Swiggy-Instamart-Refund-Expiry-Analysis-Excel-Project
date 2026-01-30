@@ -85,7 +85,7 @@ Dates → Order / Delivery / Expiry
 
 Numeric → Amount fields
 
-🧮 Derived Columns Created
+## 🧮 Derived Columns Created
 ✅ Expired Flag
 
 Identifies if delivery happened after expiry.
@@ -118,18 +118,11 @@ Captures financial impact.
 ## 📊 KPI Metrics Built
 
 Total Orders
-
 Refund Orders
-
 Refund Rate %
-
 Total Revenue
-
 Total Refund Loss
-
 Refund Loss %
-
-Expiry Refund %
 
 Example formulas:
 
@@ -137,7 +130,7 @@ Total Orders = COUNTA(tbl_Instamart[Order_ID])
 Refund Orders = COUNTIF(tbl_Instamart[Refund_Requested],"Yes")
 Total Refund Loss = SUM(tbl_Instamart[Refund_Loss])
 
-📈 Pivot Table Analysis
+## 📈 Pivot Table Analysis
 Refund by Reason
 
 Identified top refund causes
@@ -262,3 +255,10 @@ Engineer analytical features
 Perform structured Excel analysis
 
 Generate operational recommendations
+
+## 🙋‍♂️ About Me
+
+This dashboard was created by Mrunmayee Hasabnis, a data enthusiast with experience in retail IT and a strong interest in data analytics and visualization
+
+Connect with me on (http://www.linkedin.com/in/mrunmayeeee)
+
