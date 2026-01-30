@@ -199,17 +199,6 @@ KPI metrics
 
 Slicers & filters
 
-## 📷 Suggested Repo Structure
-swiggy-instamart-refund-analysis/
-│
-├── data/
-│   └── swiggy_instamart_refund_analysis_100_rows.xlsx
-│
-├── dashboard/
-│   └── excel_dashboard_screenshot.png
-│
-├── README.md
-
 ## 🧠 Skills Demonstrated
 
 Data cleaning
